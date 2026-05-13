@@ -12,3 +12,13 @@ typealias CommandOutput<T> = Pair<T, DomainEvents>
 
 sealed interface DomainEvent
 
+typealias ReservationId = EntityId<Reservation>
+
+data class ReservationWasMade(
+    val reservationId: ReservationId,
+    val reservationPeriod: Period,
+    val numberOfGuests: Int,
+    val roomType: RoomType,
+) : DomainEvent
+
+data class RoomWasAssigned(val id: Uuid) : DomainEvent
