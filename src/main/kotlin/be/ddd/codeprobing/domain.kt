@@ -1,6 +1,6 @@
 @file:OptIn(ExperimentalUuidApi::class)
 
-package be.ddd.domainprototyping
+package be.ddd.codeprobing
 
 import kotlin.uuid.ExperimentalUuidApi
 
